@@ -1,29 +1,66 @@
-## Hello! I am William Lopes 👋🏻
+<h1 align="center">Hi, I'm William Lopes 👋</h1>
+<h3 align="center">Data Engineer · turning raw data into reliable pipelines and clear insights</h3>
 
-🔭 I’m currently working as a Senior Data Analyst
+<p align="center">
+I design and build end-to-end data solutions: from ingesting data out of source systems,<br>
+through large-scale processing with Spark, to the dashboards that business teams use every day.
+</p>
 
-🌱 I’m currently learning Python for Data Analysts
+---
 
-##
+### 🚀 What I do
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="William-MySQL" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original-wordmark.svg">
-  <img align="center" alt="William-Python" height="30" width="40" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg">  
-</div>
+- 🔄 Build **batch and event-driven pipelines** that move data from source systems into the cloud
+- ⚡ Process and refine large volumes of data with **Apache Spark**, following the **Medallion Architecture** (Bronze, Silver, Gold)
+- 🧱 Model data for analytics, with fact and dimension tables ready for consumption
+- 📊 Deliver **dashboards and KPIs** that support decision making
+- 🤖 Use **AI-assisted development** to speed up every stage of the data lifecycle
 
-##
- 
-<div> 
-  <a href="https://www.linkedin.com/in/william-lopes-98997091/" target="_blank"><img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white" target="_blank"></a> 
-  
-</div>
-<!--
-**eng-william/eng-william** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+---
 
-Here are some ideas to get you started:
+### 🛠️ My data stack, from source to insight
 
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
--->
+<table align="center">
+  <tr>
+    <td align="center" width="170"><b>📥 Ingestion</b></td>
+    <td align="center" width="170"><b>⚙️ Processing</b></td>
+    <td align="center" width="170"><b>🗄️ Storage</b></td>
+    <td align="center" width="170"><b>📊 Visualization</b></td>
+  </tr>
+  <tr>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" height="45" alt="Apache Kafka" title="Apache Kafka"><br>
+      <sub>Apache Kafka</sub>
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachespark/apachespark-original.svg" height="45" alt="Apache Spark" title="Apache Spark"><br>
+      <sub>Apache Spark</sub><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" alt="Python" title="Python"><br>
+      <sub>Python</sub><br><br>
+      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" title="SQL">
+    </td>
+    <td align="center">
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="45" alt="Azure Blob Storage" title="Azure Blob Storage"><br>
+      <sub>Azure Blob Storage</sub><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="45" alt="PostgreSQL" title="PostgreSQL"><br>
+      <sub>PostgreSQL</sub><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="45" alt="MongoDB" title="MongoDB"><br>
+      <sub>MongoDB</sub><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="45" alt="MySQL" title="MySQL"><br>
+      <sub>MySQL</sub>
+    </td>
+    <td align="center">
+      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI" title="Power BI"><br><br>
+      <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" title="Looker Studio">
+    </td>
+  </tr>
+</table>
+
+<p align="center"><sub>Kafka ➜ Spark ➜ Azure ➜ Power BI · data flowing from source to decision</sub></p>
+
+---
+
+### 🌱 Currently
+
+- Building data pipelines for **multichannel messaging** (email, WhatsApp and SMS) with Spark and **Salesforce Marketing Cloud**
+- Writing tested, versioned data code with CI/CD on **GitHub Actions**
