@@ -29,7 +29,10 @@ through large-scale processing with Spark, to the dashboards that business teams
   </tr>
   <tr>
     <td align="center">
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/apachekafka/apachekafka-original.svg" height="45" alt="Apache Kafka" title="Apache Kafka"><br>
+      <picture>
+        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/kafka-claro.svg">
+        <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/kafka-escuro.svg" height="45" alt="Apache Kafka" title="Apache Kafka">
+      </picture><br>
       <sub>Apache Kafka</sub>
     </td>
     <td align="center">
@@ -37,7 +40,8 @@ through large-scale processing with Spark, to the dashboards that business teams
       <sub>Apache Spark</sub><br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" alt="Python" title="Python"><br>
       <sub>Python</sub><br><br>
-      <img src="https://img.shields.io/badge/SQL-336791?style=for-the-badge" alt="SQL" title="SQL">
+      <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/sql.svg" height="45" alt="SQL" title="SQL"><br>
+      <sub>SQL</sub>
     </td>
     <td align="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="45" alt="Azure Blob Storage" title="Azure Blob Storage"><br>
@@ -50,8 +54,10 @@ through large-scale processing with Spark, to the dashboards that business teams
       <sub>MySQL</sub>
     </td>
     <td align="center">
-      <img src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge" alt="Power BI" title="Power BI"><br><br>
-      <img src="https://img.shields.io/badge/Looker%20Studio-4285F4?style=for-the-badge&logo=looker&logoColor=white" alt="Looker Studio" title="Looker Studio">
+      <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/powerbi.svg" height="45" alt="Power BI" title="Power BI"><br>
+      <sub>Power BI</sub><br><br>
+      <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/looker-studio.svg" height="45" alt="Looker Studio" title="Looker Studio"><br>
+      <sub>Looker Studio</sub>
     </td>
   </tr>
 </table>
