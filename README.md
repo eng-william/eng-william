@@ -30,8 +30,8 @@ through large-scale processing with Spark, to the dashboards that business teams
   <tr>
     <td align="center">
       <picture>
-        <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/kafka-claro.svg">
-        <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/kafka-escuro.svg" height="45" alt="Apache Kafka" title="Apache Kafka">
+        <source media="(prefers-color-scheme: dark)" srcset="https://cdn.jsdelivr.net/gh/eng-william/eng-william@0e4c969/assets/kafka-claro.svg">
+        <img src="https://cdn.jsdelivr.net/gh/eng-william/eng-william@0e4c969/assets/kafka-escuro.svg" height="45" alt="Apache Kafka" title="Apache Kafka">
       </picture><br>
       <sub>Apache Kafka</sub>
     </td>
@@ -40,7 +40,7 @@ through large-scale processing with Spark, to the dashboards that business teams
       <sub>Apache Spark</sub><br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/python/python-original.svg" height="45" alt="Python" title="Python"><br>
       <sub>Python</sub><br><br>
-      <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/sql.svg" height="45" alt="SQL" title="SQL"><br>
+      <img src="https://cdn.jsdelivr.net/gh/eng-william/eng-william@0e4c969/assets/sql.svg" height="45" alt="SQL" title="SQL"><br>
       <sub>SQL</sub>
     </td>
     <td align="center">
@@ -54,9 +54,9 @@ through large-scale processing with Spark, to the dashboards that business teams
       <sub>MySQL</sub>
     </td>
     <td align="center">
-      <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/powerbi.svg" height="45" alt="Power BI" title="Power BI"><br>
+      <img src="https://cdn.jsdelivr.net/gh/eng-william/eng-william@0e4c969/assets/powerbi.svg" height="45" alt="Power BI" title="Power BI"><br>
       <sub>Power BI</sub><br><br>
-      <img src="https://raw.githubusercontent.com/eng-william/eng-william/main/assets/looker-studio.svg" height="45" alt="Looker Studio" title="Looker Studio"><br>
+      <img src="https://cdn.jsdelivr.net/gh/eng-william/eng-william@0e4c969/assets/looker-studio.svg" height="45" alt="Looker Studio" title="Looker Studio"><br>
       <sub>Looker Studio</sub>
     </td>
   </tr>
