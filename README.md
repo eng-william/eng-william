@@ -11,7 +11,7 @@ through large-scale processing with Spark, to the dashboards that business teams
 ### 🚀 What I do
 
 - 🔄 Build **batch and event-driven pipelines** that move data from source systems into the cloud
-- ⚡ Process and refine large volumes of data with **Apache Spark**, following the **Medallion Architecture** (Bronze, Silver, Gold)
+- ⚡ Process and refine large volumes of data with **Apache Spark**, following the **Medallion Architecture**
 - 🧱 Model data for analytics, with fact and dimension tables ready for consumption
 - 📊 Deliver **dashboards and KPIs** that support decision making
 - 🤖 Use **AI-assisted development** to speed up every stage of the data lifecycle
