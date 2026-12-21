@@ -49,9 +49,7 @@ through large-scale processing with Spark, to the dashboards that business teams
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="45" alt="PostgreSQL" title="PostgreSQL"><br>
       <sub>PostgreSQL</sub><br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="45" alt="MongoDB" title="MongoDB"><br>
-      <sub>MongoDB</sub><br><br>
-      <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mysql/mysql-original.svg" height="45" alt="MySQL" title="MySQL"><br>
-      <sub>MySQL</sub>
+      <sub>MongoDB</sub>
     </td>
     <td align="center">
       <img src="https://cdn.jsdelivr.net/gh/eng-william/eng-william@0e4c969/assets/powerbi.svg" height="45" alt="Power BI" title="Power BI"><br>
