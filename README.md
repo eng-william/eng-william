@@ -46,6 +46,8 @@ through large-scale processing with Spark, to the dashboards that business teams
     <td align="center">
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/azure/azure-original.svg" height="45" alt="Azure Blob Storage" title="Azure Blob Storage"><br>
       <sub>Azure Blob Storage</sub><br><br>
+      <img src="https://cdn.jsdelivr.net/gh/eng-william/eng-william@c534d89/assets/s3.svg" height="45" alt="Amazon S3" title="Amazon S3"><br>
+      <sub>Amazon S3</sub><br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/postgresql/postgresql-original.svg" height="45" alt="PostgreSQL" title="PostgreSQL"><br>
       <sub>PostgreSQL</sub><br><br>
       <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/mongodb/mongodb-original.svg" height="45" alt="MongoDB" title="MongoDB"><br>
